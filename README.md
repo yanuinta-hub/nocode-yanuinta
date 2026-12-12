@@ -1,53 +1,52 @@
-# No Code
+# Sem Código
 
-No code is the best way to write secure and reliable applications. Write nothing; deploy nowhere.
+O Sem Código é o melhor jeito de escrever apps de forma segura e confiável. Escreva nada; Poste em lugar nenhum.
 
-## Getting Started
+## Começando
 
-Start by not writing any code.
-
-```
-
-```
-
-This is just an example application, but imagine it doing anything you want. Adding new features is easy too:
+Comece por não escrevendo nenhum código.
 
 ```
 
 ```
 
-The possibilities are endless.
+Esse é só um aplicativo de exemplo, mas imagine fazendo o que quiser. Colocar novas funções é fácil também: 
+```
 
-### Building the Application
+```
 
-Now that you have not done anything it's time to build your application:
+As possibilidades são infinitas
+
+### buildano o projeto
+
+Agora que você não fez nada, tá na hora de buildar o projeto
 
 ```
 
 ```
 
-Yep. That's it. You should see the following output:
+É, é isso. Você deveria ver o que saiu:
 
 ```
 
 ```
 
-### Deploying
+### Publicar
 
-While you still have not done anything it's time to deploy your application. By running the following command you can deploy your application absolutely nowhere.
+Quando você ainda não tiver feito nada, é hora de publicar. Usando esse comando, você pode publicar isso em nenhum lugar:
+```
+
+```
+
+É bem simples, e quando você precisa escalonar o programa, é só fazer
 
 ```
 
 ```
 
-It's that simple. And when it comes time to scale the application, all you have to do is:
+Você sabe, né?
 
-```
+## Contribuição
 
-```
+Você não faz
 
-I know right?
-
-## Contributing
-
-You don't.
