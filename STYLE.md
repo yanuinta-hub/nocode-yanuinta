@@ -1,18 +1,17 @@
-# No Code Style Guide
+# Estilo do Sem Codígo
 
-All no code programs are the same, regardless of use case, any code you write is a liability.
+Todos nos programas do Sem Codígo são os mesmos, sem considerar o uso acaso, qualquer codígo que você escrever é um passivo.
 
-## File Extensions
+## Extensões
 
-No code is not stored in files, but if you must, use the `.no` file extension.
-
+Sem Codígo não é guardado nos arquivos, mas se quiser, use a extensão ".no'
 ```
 main.no
 ```
 
 ## Linters
 
-There is only one way to write no code and the `du` command can help you identify any issues. 
+Tem apenas um jeito de programar no Sem Codígo e o comando "du" pode te ajudar a encontrar qualquer erro.
 
 ```
 du -h main.no
@@ -22,22 +21,21 @@ du -h main.no
 0       main.no
 ```
 
-> The only valid code is no code.
+> O único válido é o Sem Codígo.
 
-## Code Reviews
+## Avaliação de codígo
 
-The no code community has adopted the following conventions when reviewing code changes:
+A comunidade do Sem Codígo adotou as formas de convenção seguidas:
 
-When the change contains no code additions or modifications:
+Quando a modificação contiver nenhuma adição ou modificação:
 
 ```
-LGTM # Looks Good To Me
+PBPM # Parece Bom Pra Mim
 ```
 
 When the change includes code additions or modifications:
 
 ```
-CIAL # Code Is A Liability
+CTP # Codígo Tem Passivo
 ```
-
-> Change requests that fall into this category should be rejected immediately.
+> Pedidos de mudança que vão a essa categoria precisa ser imediatamente rejeitados.
