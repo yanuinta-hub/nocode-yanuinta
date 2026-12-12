@@ -1,1 +1,1 @@
-All changes are welcome as long as no code is involved. If you run into any bugs, please file an issue and explain how that was even possible.
+Toda mudança é bem vinda contanto que não seja um código. Se você achar qualquer erro, faça um issue e explique como isso foi possível.
