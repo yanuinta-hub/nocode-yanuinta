@@ -1,10 +1,10 @@
-# Estilo do Sem Codígo
+# Estilo do Sem Código
 
-Todos nos programas do Sem Codígo são os mesmos, sem considerar o uso acaso, qualquer codígo que você escrever é um passivo.
+Todos nos programas do Sem Código são os mesmos, sem considerar o uso acaso, qualquer código que você escrever é um passivo.
 
 ## Extensões
 
-Sem Codígo não é guardado nos arquivos, mas se quiser, use a extensão ".no'
+Sem Código não é guardado nos arquivos, mas se quiser, use a extensão ".no'
 ```
 main.no
 ```
@@ -21,11 +21,11 @@ du -h main.no
 0       main.no
 ```
 
-> O único válido é o Sem Codígo.
+> O único válido é o Sem Código.
 
-## Avaliação de codígo
+## Avaliação de código
 
-A comunidade do Sem Codígo adotou as formas de convenção seguidas:
+A comunidade do Sem Código adotou as formas de convenção seguidas:
 
 Quando a modificação contiver nenhuma adição ou modificação:
 
